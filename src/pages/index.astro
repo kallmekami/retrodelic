@@ -1,0 +1,202 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { contact, education, experience, languages, skillData } from '../data/resume';
+---
+
+<BaseLayout title="KAMIOPS — Kamyar Zarefar" description="Kamyar Zarefar — Linux SysAdmin & DevOps Engineer. Resume / portfolio.">
+  <div id="awge-tube-border" class="awge-tube-border awge-tube-border-mobile" aria-hidden="true"></div>
+  <div class="awge-tube-shape">
+    <div class="noise" aria-hidden="true"></div>
+    <div id="loader" aria-hidden="true">
+      <div class="loader-text" id="loader-text">LOADING</div>
+      <div class="loader-bar"><div class="loader-fill" id="loader-fill"></div></div>
+      <div class="loader-pct" id="loader-pct">0%</div>
+    </div>
+
+    <div id="awge-content" class="awge-content">
+      <!-- LANDING -->
+      <section id="landing" class="landing turn-on">
+        <div class="landing-logo glitch" data-text="KAMIOPS">KAMI<span class="accent">OPS</span></div>
+        <div class="landing-sub">KAMYAR ZAREFAR<br />LINUX SYSADMIN / DEVOPS ENGINEER</div>
+        <button id="enter-btn" class="enter-btn" type="button">[ CLICK TO ENTER ]</button>
+        <div class="landing-copy">© 2026 KAMIOPS / RASHT, IRAN</div>
+      </section>
+
+      <!-- HOME -->
+      <div id="home" style="display:none">
+        <header class="home-header">
+          <div class="brand" id="brand-home" role="button" tabindex="0">
+            KAMIOPS
+            <small>RETRODELIC RESUME SYSTEM</small>
+          </div>
+          <div class="header-right">
+            <div><span class="live">●</span> ONLINE</div>
+            <div>RASHT, IRAN</div>
+          </div>
+        </header>
+
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>KAMYAR ZAREFAR</span>
+            <span class="y">/</span>
+            <span>LINUX SYSTEM ADMINISTRATOR</span>
+            <span class="y">/</span>
+            <span>DEVOPS ENGINEER</span>
+            <span class="y">/</span>
+            <span>DOCKER · KUBERNETES · CI/CD · ZABBIX · OPENSTACK</span>
+            <span class="y">/</span>
+            <span>AVAILABLE FOR WORK</span>
+            <span class="y">/</span>
+            <span>KAMYAR ZAREFAR</span>
+            <span class="y">/</span>
+            <span>LINUX SYSTEM ADMINISTRATOR</span>
+            <span class="y">/</span>
+            <span>DEVOPS ENGINEER</span>
+            <span class="y">/</span>
+            <span>DOCKER · KUBERNETES · CI/CD · ZABBIX · OPENSTACK</span>
+            <span class="y">/</span>
+            <span>AVAILABLE FOR WORK</span>
+            <span class="y">/</span>
+          </div>
+        </div>
+
+        <nav class="nav-grid" aria-label="Main sections">
+          <button class="nav-item" data-page="about" type="button">
+            <div class="nav-icon"><div class="icon-inner green">&gt;_</div></div>
+            <div class="icon-label">ABOUT</div>
+          </button>
+
+          <button class="nav-item" data-page="work" type="button">
+            <div class="nav-icon"><div class="icon-inner yellow">[ ]</div></div>
+            <div class="icon-label">WORK</div>
+          </button>
+
+          <button class="nav-item" data-page="skills" type="button">
+            <div class="nav-icon"><div class="icon-inner">#!</div></div>
+            <div class="icon-label">STACK</div>
+          </button>
+
+          <button class="nav-item" data-page="contact" type="button">
+            <div class="nav-icon"><div class="icon-inner green">@</div></div>
+            <div class="icon-label">CONTACT</div>
+          </button>
+
+          <a class="nav-item" href={contact.linkedinUrl} target="_blank" rel="noreferrer noopener">
+            <div class="nav-icon"><div class="icon-inner">in</div></div>
+            <div class="icon-label">LINKEDIN</div>
+          </a>
+
+          <button class="nav-item" data-page="edu" type="button">
+            <div class="nav-icon"><div class="icon-inner red">?</div></div>
+            <div class="icon-label">EDU</div>
+          </button>
+        </nav>
+
+        <footer class="site-footer">
+          <span>© 2026 <span class="y">KAMIOPS</span></span>
+          <span>BUILT WITH ASTRO + TS</span>
+          <span>RESUME.RETRODELIC.IR</span>
+        </footer>
+      </div>
+
+      <!-- ABOUT -->
+      <section id="page-about" class="page" aria-labelledby="about-title">
+        <button class="back-btn" data-page="home" type="button">BACK</button>
+        <h1 class="page-title" id="about-title"><span class="y">//</span> ABOUT</h1>
+        <div class="block">
+          <h3>// SUMMARY</h3>
+          <p>Linux SysAdmin &amp; DevOps Engineer with hands-on experience in hosting environments, containerization, and CI/CD automation. Keeping servers healthy, pipelines fast, and deployments boring.</p>
+        </div>
+        <div class="block">
+          <h3>// PHILOSOPHY</h3>
+          <p>From cPanel/WHM to Kubernetes clusters — worked across the full infra stack. Currently leveling up in cloud-native tooling and platform engineering.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="num">3+</span><span class="lbl">YRS OPS</span></div>
+          <div class="stat"><span class="num">3</span><span class="lbl">COMPANIES</span></div>
+          <div class="stat"><span class="num">∞</span><span class="lbl">TICKETS</span></div>
+        </div>
+      </section>
+
+      <!-- WORK -->
+      <section id="page-work" class="page" aria-labelledby="work-title">
+        <button class="back-btn" data-page="home" type="button">BACK</button>
+        <h1 class="page-title" id="work-title"><span class="y">//</span> WORK</h1>
+        {experience.map((job) => (
+          <article class="entry">
+            <div class="company">{job.company}</div>
+            <div class="role">{job.role}</div>
+            <div class="period">{job.period}</div>
+            <p class="desc">{job.desc}</p>
+            <div class="tags">
+              {job.tags.map((tag) => <span class="tag">{tag}</span>)}
+            </div>
+          </article>
+        ))}
+      </section>
+
+      <!-- STACK -->
+      <section id="page-skills" class="page" aria-labelledby="skills-title">
+        <button class="back-btn" data-page="home" type="button">BACK</button>
+        <h1 class="page-title" id="skills-title"><span class="y">//</span> STACK</h1>
+        <div class="terminal">
+          <div class="term-bar">
+            <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+            <span class="title">kamiops@devbox:~</span>
+          </div>
+          <div class="term-body" id="term-output"></div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="page-contact" class="page" aria-labelledby="contact-title">
+        <button class="back-btn" data-page="home" type="button">BACK</button>
+        <h1 class="page-title" id="contact-title"><span class="y">//</span> CONTACT</h1>
+        <div class="contact-list">
+          <div class="contact-row">
+            <div class="clabel">EMAIL</div>
+            <a class="cvalue" href={`mailto:${contact.email}`}>{contact.email}</a>
+          </div>
+          <div class="contact-row">
+            <div class="clabel">LINKEDIN</div>
+            <a class="cvalue" href={contact.linkedinUrl} target="_blank" rel="noreferrer noopener">{contact.linkedinLabel}</a>
+          </div>
+          <div class="contact-row">
+            <div class="clabel">PHONE</div>
+            <a class="cvalue" href={`tel:${contact.phoneHref}`}>{contact.phoneDisplay}</a>
+          </div>
+          <div class="contact-row">
+            <div class="clabel">LOCATION</div>
+            <div class="cvalue">{contact.location}</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDU -->
+      <section id="page-edu" class="page" aria-labelledby="edu-title">
+        <button class="back-btn" data-page="home" type="button">BACK</button>
+        <h1 class="page-title" id="edu-title"><span class="y">//</span> EDUCATION</h1>
+        {education.map((edu) => (
+          <article class="entry">
+            <div class="company">{edu.school}</div>
+            <div class="role">{edu.degree}</div>
+            <div class="period">{edu.period}</div>
+            <p class="desc">{edu.desc}</p>
+            <div class="tags">{edu.tags.map((tag) => <span class="tag">{tag}</span>)}</div>
+          </article>
+        ))}
+        <div class="block" style="margin-top:8px;">
+          <h3>// LANGUAGES</h3>
+          <p set:html={languages}></p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script is:inline define:vars={{ skillData }}>
+    window.skillData = skillData;
+  </script>
+  <script>
+    import '../scripts/main.ts';
+  </script>
+</BaseLayout>

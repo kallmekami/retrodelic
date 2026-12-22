@@ -1,0 +1,14 @@
+services:
+  retrodelic:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: retrodelic
+    restart: unless-stopped
+    networks:
+      - stuvo
+
+networks:
+  stuvo:
+    external: true
+    name: stuvo_stuvo
