@@ -19,25 +19,21 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 /* CRT tube frame */
 .awge-tube-border{
   position:fixed;inset:0;z-index:1000;pointer-events:none;
-  background:transparent;
+  background:url('https://dwvo2npct47gg.cloudfront.net/images/border-desktop-kedit.png') center/100% 100% no-repeat;
+}
+@media (max-width: 768px), (orientation: portrait) and (max-width: 1024px){
+  .awge-tube-border{background-image:url('https://dwvo2npct47gg.cloudfront.net/images/border-compressed-2.png');}
 }
 .awge-tube-shape{
   position:fixed;
-  inset:3.2% 4.2%;
+  inset:4.5% 6.5%;
   z-index:1;
   overflow:hidden;
   background:#000;
-  border-radius:22px;
-  border:10px solid #1a1a1a;
-  box-shadow:
-    0 0 0 2px #3a3a3a,
-    0 0 0 6px #111,
-    0 0 0 8px #2e2e2e,
-    0 18px 60px rgba(0,0,0,.75),
-    inset 0 0 60px rgba(0,0,0,.55);
+  border-radius:18px;
 }
 @media (max-width: 768px){
-  .awge-tube-shape{inset:2.5% 3%; border-radius:16px; border-width:7px;}
+  .awge-tube-shape{inset:5.5% 5%; border-radius:14px;}
 }
 
 /* screen overlays */
