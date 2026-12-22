@@ -31,50 +31,41 @@ export type SkillGroup = {
 export const experience: Experience[] = [
   {
     company: 'SERVER.IR',
-    role: 'Linux System Administrator',
+    role: 'Senior System Administrator / DevOps',
     period: 'Jun 2026 — Present',
     desc:
-      'Managing Linux-based hosting and server environments. Working with cPanel/WHM, Plesk, and DirectAdmin. Managing SSL, DNS, mail, and hosting services. Monitoring infrastructure with Zabbix and Grafana. Working with OpenStack environments and cloud infrastructure operations.',
-    tags: ['Linux', 'cPanel', 'Plesk', 'DirectAdmin', 'OpenStack', 'Zabbix'],
+      'Administer and maintain Linux production servers and hosting infrastructure. Manage and operate OpenStack cloud environments and KVM-based virtualization platforms. Deploy, manage, and troubleshoot Docker containers and containerized applications. Troubleshoot Apache, Nginx, DNS, mail services, and SSL/TLS issues. Monitor system health, optimize performance, and automate routine operations with Bash scripting and AI-powered workflows.',
+    tags: ['Linux', 'OpenStack', 'KVM', 'Docker', 'Nginx', 'Bash', 'AI Automation'],
   },
   {
-    company: 'ALMAS HOST',
-    role: 'Linux System Administrator',
-    period: 'Jul 2024 — Jun 2026',
+    company: 'FARTAK WEB DEVELOPMENT',
+    role: 'Linux System Administrator & DevOps',
+    period: 'Aug 2024 — Jun 2026',
     desc:
-      'Managed Linux hosting with cPanel/WHM and WHMCS. SSL installation, DNS, Apache/Nginx troubleshooting, email services. Handled hosting support and technical requests for clients.',
-    tags: ['Linux', 'cPanel', 'Nginx', 'Bash', 'WHMCS', 'Docker'],
+      'Managed a small hosting infrastructure including ticketing systems, backups, and virtualized environments (around 20 servers and 200+ client services). Containerized and deployed applications with Docker and Kubernetes. Automated routine tasks with n8n, Bash, and Python. Set up logging/monitoring and implemented basic high availability and load balancing for services.',
+    tags: ['Linux', 'Docker', 'Kubernetes', 'n8n', 'Python', 'VMware', 'HA/LB'],
   },
   {
-    company: 'TRADER4',
-    role: 'Junior DevOps Engineer (Internship)',
-    period: 'Apr 2022 — Mar 2023',
+    company: 'TRADING 4',
+    role: 'DevOps Intern',
+    period: 'Mar 2023 — May 2023',
     desc:
-      'Docker and Kubernetes environments. GitLab CI/CD pipelines. Managed Deployments, Services, Ingress, ConfigMaps, and Secrets.',
-    tags: ['K8s', 'Docker', 'GitLab CI', 'Helm'],
-  },
-  {
-    company: 'ASIATECH',
-    role: 'Linux SysAdmin Intern',
-    period: 'Jun 2019 — Sep 2019',
-    desc:
-      'Linux server administration fundamentals. Apache, Nginx, MySQL. Troubleshooting and maintenance in hosting environments.',
-    tags: ['Linux', 'Apache', 'MySQL'],
+      'Worked with Linux services, Docker, and Kubernetes clusters. Helped establish continuous build environments to speed up software development and deployments.',
+    tags: ['Linux', 'Docker', 'Kubernetes', 'CI/CD'],
   },
 ];
 
 export const education: Education[] = [
   {
-    school: 'AZAD UNIVERSITY',
-    degree: 'B.Sc. Computer Engineering',
-    period: '2021 — In Progress · Rasht',
-    desc:
-      'Currently pursuing undergraduate degree in Computer Engineering while working full-time in Linux administration and DevOps.',
-    tags: ['CS', 'Networks', 'Systems'],
+    school: 'DIPLOMA',
+    degree: 'Mathematics & Physics',
+    period: 'High School Diploma',
+    desc: 'Diploma in Mathematics and Physics.',
+    tags: ['Math', 'Physics'],
   },
 ];
 
-export const languages = 'Persian — Native&nbsp;&nbsp;|&nbsp;&nbsp;English — Professional';
+export const languages = 'Persian — Native&nbsp;&nbsp;|&nbsp;&nbsp;English — Advanced';
 
 export const contact: Contact = {
   email: 'kamyarzrfr2207@gmail.com',
@@ -85,22 +76,25 @@ export const contact: Contact = {
   location: 'Rasht, Gilan, Iran',
 };
 
+export const about = {
+  summary:
+    'DevOps Engineer with a strong background in Linux System Administration and hands-on experience in designing, implementing, and maintaining production and hosting infrastructures. Focused on reliable deployments, stable uptime, and practical automation.',
+  philosophy:
+    'I optimize service management with Docker and Kubernetes, and keep systems healthy through monitoring, high availability, and load balancing. My approach goes beyond tools — continuous improvement, fewer operational errors, and better system efficiency.',
+};
+
 export const skillData: SkillGroup[] = [
   {
+    cmd: 'cat /etc/skills/sysadmin',
+    out: ['Linux Administration', 'Server Virtualization (ESX/VMware)', 'OpenStack / KVM', 'System Troubleshooting', 'Performance & Availability'],
+  },
+  {
     cmd: 'cat /etc/skills/containers',
-    out: ['Docker', 'Kubernetes', 'Helm', 'Pods / Deployments / Services', 'Ingress / ConfigMaps / Secrets'],
+    out: ['Docker', 'Kubernetes', 'Helm', 'Containerized Deployments'],
   },
   {
     cmd: 'cat /etc/skills/cicd',
-    out: ['GitLab CI/CD', 'Ansible', 'Bash Scripting', 'N8N', 'Git'],
-  },
-  {
-    cmd: 'cat /etc/skills/hosting',
-    out: ['Linux Admin', 'cPanel / WHM', 'Plesk', 'DirectAdmin', 'WHMCS', 'Apache / Nginx'],
-  },
-  {
-    cmd: 'cat /etc/skills/cloud',
-    out: ['OpenStack', 'VMware'],
+    out: ['GitLab CI/CD', 'Jenkins', 'Ansible', 'Shell Scripting', 'n8n', 'Git / Jira'],
   },
   {
     cmd: 'cat /etc/skills/monitoring',
@@ -108,6 +102,10 @@ export const skillData: SkillGroup[] = [
   },
   {
     cmd: 'cat /etc/skills/network',
-    out: ['MikroTik', 'Cisco CCNA', 'HAProxy', 'Keepalived', 'MySQL'],
+    out: ['Nginx / Apache', 'DNS / SSL/TLS / Mail', 'HAProxy / Keepalived', 'MikroTik', 'Cisco CCNA'],
+  },
+  {
+    cmd: 'cat /etc/skills/programming',
+    out: ['Python (Medium)', 'MySQL'],
   },
 ];
