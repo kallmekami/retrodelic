@@ -57,6 +57,13 @@ export const experience: Experience[] = [
 
 export const education: Education[] = [
   {
+    school: 'B.Sc. COMPUTER ENGINEERING',
+    degree: 'Computer Engineering',
+    period: '1401 — 1405',
+    desc: 'Bachelor of Science in Computer Engineering.',
+    tags: ['Computer Engineering', 'Software', 'Systems'],
+  },
+  {
     school: 'DIPLOMA',
     degree: 'Mathematics & Physics',
     period: 'High School Diploma',
@@ -68,7 +75,7 @@ export const education: Education[] = [
 export const languages = 'Persian — Native&nbsp;&nbsp;|&nbsp;&nbsp;English — Advanced';
 
 export const contact: Contact = {
-  email: 'kamyarzrfr2207@gmail.com',
+  email: 'kvmykvze@gmail.com',
   linkedinUrl: 'https://linkedin.com/in/kamyar-zarefar',
   linkedinLabel: 'kamyar zarefar',
   phoneHref: '+989116941724',
